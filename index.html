@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lidiya’s Little World</title>
+<meta name="claude:search" content="Lidiya’s personal scrapbook website about crafts, music, style and little joys. Visitors can paint, play a melody, change outfit colours, flip polaroids and open a letter, in soft pink, cream, lavender and green.">
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:ital,wght@0,400;0,600;1,400&family=Nunito&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><button type="button" id="menu" aria-expanded="false" aria-controls="nav">☰ Menu</button><nav id="nav" aria-label="Main"><a href="#home">Home</a><a href="#story">Story</a><a href="#create">Create</a><a href="#music">Music</a><a href="#style">Style</a><a href="#joys">Joys</a><a href="#me">Me</a><a href="#dreams">Dreams</a><a href="#gallery">Gallery</a><a href="#letter">Letter</a></nav></header>
+<dialog id="cover" aria-labelledby="coverTitle">
+  <p class="hand">private-ish ✿</p>
+  <h2 id="coverTitle">Lidiya’s Diary</h2>
+  <p aria-hidden="true">🌸 ✦ ♡ ✦ 🌸</p>
+  <button type="button" class="btn" id="openDiary">Open the diary ♡</button>
+</dialog>
+<main>
+
+<section id="home">
+  <div class="words">
+    <p class="hand">welcome to my little world</p>
+    <h1>Hi, I’m <em>Lidiya</em> ♡</h1>
+    <p class="quote">A little creativity, a little daydreaming, and a whole lot of me.</p>
+    <p>Come in, stay a while, and look around.</p>
+    <a class="btn" href="#story">Step Into My World ♡</a>
+  </div>
+  <div class="art"><svg class="window" viewBox="0 0 300 380" role="img" aria-label="Drawing of an arched window with a moon, stars, a paper plane, music notes, hills and flowers"><path d="M15 370V150a135 135 0 0 1 270 0v220Z" fill="#ddd0f5" stroke="#fff" stroke-width="14"/><path d="M205 62a38 38 0 1 0 34 58a31 31 0 0 1-34-58Z" fill="#fff8ee"/><g fill="#fff" font-size="22"><text x="60" y="100">✦</text><text x="135" y="60">✧</text><text x="240" y="180">✦</text></g><path d="M55 170l62-22-30 52-8-20Z" fill="#fff"/><path d="M30 215q30 5 45-28" fill="none" stroke="#fff" stroke-width="3" stroke-dasharray="4 7"/><g fill="#8a3f72" font-size="34"><text x="150" y="160">♫</text><text x="190" y="205">♪</text><text x="120" y="232">♡</text></g><path d="M22 275q70-60 150 0t106-15v103H22Z" fill="#c5d8c0"/><path d="M22 320q90-45 160-5t96-5v53H22Z" fill="#93b88a"/><g transform="translate(65 285) scale(1.2)"><path d="M0 0v60" stroke="#5f7d62" stroke-width="5"/><g fill="#f8cddd"><circle cy="-14" r="11"/><circle cx="13" cy="-4" r="11"/><circle cx="8" cy="12" r="11"/><circle cx="-8" cy="12" r="11"/><circle cx="-13" cy="-4" r="11"/></g><circle r="8" fill="#f4cf6b"/></g><g transform="translate(120 320) scale(0.8)"><path d="M0 0v60" stroke="#5f7d62" stroke-width="5"/><g fill="#fff8ee"><circle cy="-14" r="11"/><circle cx="13" cy="-4" r="11"/><circle cx="8" cy="12" r="11"/><circle cx="-8" cy="12" r="11"/><circle cx="-13" cy="-4" r="11"/></g><circle r="8" fill="#f4cf6b"/></g><g transform="translate(230 295) scale(1)"><path d="M0 0v60" stroke="#5f7d62" stroke-width="5"/><g fill="#f29bbb"><circle cy="-14" r="11"/><circle cx="13" cy="-4" r="11"/><circle cx="8" cy="12" r="11"/><circle cx="-8" cy="12" r="11"/><circle cx="-13" cy="-4" r="11"/></g><circle r="8" fill="#f4cf6b"/></g></svg></div>
+</section>
+
+<section id="story" class="reveal">
+  <h2>My story, in little pages</h2>
+  <div class="board story">
+    <p><b class="hand">I’m Lidiya ♡</b><br>I’m someone who finds happiness in little things and beauty in the details. I love being creative, exploring new ideas, and turning simple things into something special.</p>
+    <p><b class="hand">my way</b><br>Whether it’s art, DIY crafts, decorating, styling outfits, or creating aesthetic videos, I enjoy expressing myself in my own unique way.</p>
+    <p><b class="hand">soft spots</b><br>I have a soft spot for beautiful aesthetics, traditional outfits, meaningful memories, and things that carry a personal touch. I enjoy experimenting with colours, creating things with my hands, and finding inspiration in everyday life.</p>
+  </div>
+</section>
+<section id="create" class="reveal">
+  <h2>My creative side</h2>
+  <p class="quote">“I love turning ordinary things into something special. Give me a little inspiration and a creative idea, and I’ll find my own way to bring it to life.”</p>
+  <p>Paint, paper, ribbons and old things waiting for a second life.</p>
+  <div class="board">
+    <figure class="polaroid"><div class="pic craft">✂️🎀</div><figcaption>handmade with patience</figcaption></figure>
+    <figure class="polaroid"><button type="button" id="upcycle" class="pic jar" aria-pressed="false">🫙</button><figcaption id="upcycleText" aria-live="polite">an old jar… tap it</figcaption></figure>
+    <div class="paper">
+      <p class="hand">paint a little patch</p>
+      <div id="swatches" role="group" aria-label="Paint colour"></div>
+      <div id="canvas" role="group" aria-label="Painting squares"></div>
+    </div>
+  </div>
+</section>
+
+<section id="music" class="reveal">
+  <h2>My music &amp; moods</h2>
+  <p class="quote">“Sometimes, all I need is a melody that understands my mood. Music makes ordinary moments feel special and gives me a little space to connect with myself.”</p>
+  <p>I love melodies that match my mood, especially the soft and romantic ones.</p>
+  <div class="player">
+    <div class="phones" aria-hidden="true"></div>
+    <p class="hand" id="moodText" aria-live="polite">choose a mood</p>
+    <div class="row"><button type="button" data-tune="dreamy">☁️ Dreamy</button><button type="button" data-tune="romantic">💗 Romantic</button><button type="button" data-tune="happy">🌼 Happy</button></div>
+    <div id="notes" aria-hidden="true"></div>
+  </div>
+</section>
+
+<section id="style" class="reveal">
+  <h2>My style journal</h2>
+  <p class="quote">“Style is another little way I express myself. I love discovering colours, trying different looks, and adding personal touches that make an outfit feel like me.”</p>
+  <div class="journal">
+    <div>
+      <svg id="outfit" viewBox="0 0 200 260" role="img" aria-label="Drawing of a long flared dress with a scarf and earrings">
+        <circle cx="100" cy="36" r="22" fill="#d9a183"/><path d="M76 40Q70 6 100 8t24 32q-6-22-24-22T76 40" fill="#4a3040"/>
+        <circle cx="79" cy="50" r="4" fill="#d6a93c"/><circle cx="121" cy="50" r="4" fill="#d6a93c"/>
+        <path class="dress" d="M78 66h44l-6 54 52 128H32l52-128z"/><path class="scarf" d="M78 66l20 4 40 130-24 6z" opacity=".85"/>
+        <path d="M44 232h112" stroke="#d6a93c" stroke-width="6" stroke-dasharray="3 7"/>
+      </svg>
+    </div>
+    <div>
+      <p class="hand">today’s colour story</p>
+      <div class="row"><button type="button" data-look="#b85c86,#d9c7f2,Rose and lilac feel like a love song: gentle and dreamy and a little bit sweet. 🌸" data-story="In rose, I love a soft and romantic look: delicate accessories and little details that feel sweet.">Rose</button><button type="button" data-look="#5f7d62,#f4d9a8,Sage and cream feel like a quiet garden morning: fresh and calm and close to nature. 🌿" data-story="In sage, I enjoy a calm and simple look: earthy colours and pretty textures that feel fresh.">Sage</button><button type="button" data-look="#7656a8,#f7b8cc,Plum and blush feel ready for a celebration: rich and graceful with a happy glow. ✨" data-story="In plum, I like a festive look: traditional wear with bangles and earrings that add a graceful glow.">Plum</button></div>
+      <p id="lookText" aria-live="polite"></p>
+      <p id="outfitStory" aria-live="polite"></p>
+    </div>
+  </div>
+</section>
+
+<section id="joys" class="reveal">
+  <h2>My little joys</h2>
+  <p class="quote">“I find happiness in the little things — the details people might overlook, the moments worth remembering, and the beauty hidden in ordinary days.”</p>
+  <p>Tap a card or sticker to read its note.</p>
+  <div class="row"><button type="button" data-note="Little surprises make a day feel brighter.">🎀 surprise</button><button type="button" data-note="A peaceful moment helps me feel connected to myself.">🕊️ peace</button><button type="button" data-note="Photos and videos help me keep a moment close.">🎞️ moments</button></div>
+  <p class="hand" id="joyNote" aria-live="polite">📎</p>
+  <div class="board">
+    <button type="button" class="flip" aria-pressed="false"><span class="front"><b>🎁</b>thoughtful details</span><span class="back">A tiny extra touch can make something feel made just for you.</span></button>
+    <button type="button" class="flip" aria-pressed="false"><span class="front"><b>📷</b>meaningful memories</span><span class="back">Some moments deserve a page of their own.</span></button>
+    <button type="button" class="flip" aria-pressed="false"><span class="front"><b>🕯️</b>pretty decorations</span><span class="back">A corner feels different when it’s dressed with care.</span></button>
+    <button type="button" class="flip" aria-pressed="false"><span class="front"><b>🍃</b>everyday inspiration</span><span class="back">Ideas hide in ordinary places. I like finding them.</span></button>
+  </div>
+</section>
+
+<section id="me" class="reveal">
+  <h2>Things that feel like me</h2>
+  <div class="things">
+    <button type="button" class="bulb" data-say="Curiosity: I like exploring new ideas.">💡</button>
+    <button type="button" class="brush" data-say="Creativity: I love imagining and making.">🖌️</button>
+    <button type="button" class="ribbon" data-say="Aesthetics: colours, beauty and thoughtful details.">🎀</button>
+    <button type="button" class="sprout" data-say="Growth: discovering myself, one step at a time.">🌱</button>
+    <button type="button" class="star" data-say="Self-expression: through art, music and style.">🌟</button>
+  </div>
+  <p class="hand" id="say" aria-live="polite">tap a little thing</p>
+  <p>I’m not just one thing, and I don’t want to be defined by a single label. I’m a collection of my interests, little joys, big dreams, and everything that makes me me. ♡</p>
+</section>
+
+<section id="dreams" class="reveal">
+  <h2>My dreams &amp; becoming me</h2>
+  <p class="quote">“I’m still becoming the person I dream of being. There is so much I want to explore, create, learn, and experience. I’m learning to enjoy the journey while discovering what feels right for me.”</p>
+  <ol class="path"><li>🌰 <b>Discovering</b> who I am</li><li>🌱 <b>Learning</b> new things</li><li>🌿 <b>Exploring</b> my creative side</li><li>🌷 <b>Dreaming</b> and working towards it</li></ol>
+</section>
+
+<section id="gallery" class="reveal">
+  <h2>My inspiration wall</h2>
+  <div class="board"><button type="button" class="shot photo"><img src="images/saree.jpg" alt="Lidiya in a pink and gold traditional outfit" width="828" height="1100" loading="lazy"><span>Pink & Gold Grace</span></button><button type="button" class="shot photo"><img src="images/sea.jpg" alt="Waves rolling in near a stone sea wall" width="683" height="1100" loading="lazy"><span>Where the Waves Whisper</span></button><button type="button" class="shot photo"><img src="images/mandala.jpg" alt="Hand-drawn mandala coloured in blue" width="900" height="899" loading="lazy"><span>Circles of Calm</span></button><button type="button" class="shot photo"><img src="images/flowers.jpg" alt="Collage of flowers and colourful leaves" width="834" height="1100" loading="lazy"><span>Little Garden Blooms</span></button></div>
+  <dialog id="viewer" aria-label="Larger picture"><img id="big" src="images/flowers.jpg" alt=""><form method="dialog"><button>Close</button></form></dialog>
+</section>
+<section id="letter" class="reveal">
+  <h2>A little something about me</h2>
+  <details><summary>💌 Open my letter</summary>
+    <blockquote>“I’m drawn to anything that lets me create, imagine, and express myself. I love giving things my own touch, exploring different styles, and finding inspiration in unexpected places. Sometimes it’s a craft, sometimes an outfit, sometimes just a random idea that I feel like bringing to life. I don’t always need a plan; sometimes, I just need a little inspiration and the freedom to create. That’s one of the things I love most about being me. ♡”</blockquote>
+  </details>
+</section>
+<section class="reveal"><button type="button" class="btn" id="surprise">One last thing 🎁</button><p class="hand" id="gift" aria-live="polite"></p></section>
+</main>
+<a id="top" href="#home" aria-label="Back to top">↑</a>
+<footer><p class="hand">Made of little dreams, creative thoughts, and everything that makes me me. ♡</p><p>Made with ♡ by Lidiya</p></footer>
+<script src="script.js"></script>
+</body>
+</html>

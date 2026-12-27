@@ -1,0 +1,118 @@
+:root{--cream:#fff8ee;--pink:#f8cddd;--lav:#ddd0f5;--green:#c5d8c0;--ink:#42324e;--accent:#8a3f72}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:4.5rem}
+body{background:var(--cream) radial-gradient(#8a3f7214 1px,transparent 1px);background-size:18px 18px;color:var(--ink);font:1.05rem/1.7 Nunito,system-ui,sans-serif;text-align:center;overflow-x:hidden}
+h1,h2{font-family:Fraunces,Georgia,serif;line-height:1.15}
+h1{font-size:clamp(2.8rem,11vw,5.5rem)}
+h2{font-size:clamp(2rem,6vw,2.8rem);margin-bottom:.5rem;font-style:italic}
+.hand{font:600 1.7rem Caveat,cursive;color:var(--accent)}
+header{position:sticky;top:0;z-index:5;background:#fff8eef2;padding:.7rem}
+nav{display:flex;flex-wrap:wrap;justify-content:center;gap:.2rem 1.1rem}
+a{color:var(--accent)} nav a{text-decoration:none}
+button{font:inherit;color:var(--ink);cursor:pointer;border:0;background:#fff;border-radius:2rem;padding:.4rem 1.1rem;box-shadow:0 4px 12px #42324e22;transition:transform .25s}
+button:hover{transform:translateY(-3px)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+section{padding:4.5rem 1.25rem;max-width:62rem;margin:auto}
+.btn{display:inline-block;background:var(--accent);color:#fff;text-decoration:none;padding:.7rem 1.5rem;border-radius:2rem}
+.row,.board{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:1.5rem;margin:1.5rem 0}
+.row{gap:.7rem}
+
+/* Home collage */
+.collage{display:flex;justify-content:center;flex-wrap:wrap;margin:2.5rem 0}
+.collage span{font-size:2.8rem;width:5rem;height:6rem;display:grid;place-items:center;background:#fff;box-shadow:0 8px 20px #42324e22;rotate:-8deg;margin:-.2rem;animation:bob 5s ease-in-out infinite}
+.collage span:nth-child(even){background:var(--pink);rotate:7deg;animation-delay:-2s}
+.collage span:nth-child(3){background:var(--green);border-radius:50% 50% 0 0}
+@keyframes bob{50%{translate:0 -12px}}
+
+/* Creative side */
+.polaroid{background:#fff;padding:.7rem;box-shadow:0 10px 25px #42324e26;rotate:-4deg;font:600 1.4rem Caveat,cursive}
+.polaroid+.polaroid{rotate:3deg}
+.pic{position:relative;display:grid;place-items:center;width:12rem;height:11rem;font-size:3.5rem;border-radius:0;overflow:hidden}
+.pic img{position:absolute;width:100%;height:100%;object-fit:cover}
+.craft{background:repeating-linear-gradient(45deg,var(--pink) 0 16px,var(--lav) 16px 32px)}
+.jar{background:var(--green)}
+.paper{background:#fff;padding:1.2rem;border-radius:2rem .4rem;border:2px dashed var(--accent)}
+#swatches{display:flex;justify-content:center;gap:.6rem}
+#swatches button{width:2.2rem;height:2.2rem;padding:0;border:3px solid #fff}
+#swatches button[aria-pressed=true]{border-color:var(--ink)}
+#canvas{display:grid;grid-template-columns:repeat(6,2.2rem);gap:3px;margin-top:1rem;justify-content:center}
+#canvas button{height:2.2rem;padding:0;border-radius:.4rem;background:var(--cream)}
+
+/* Music */
+.player{position:relative;background:linear-gradient(160deg,var(--lav),var(--pink));border-radius:3rem;padding:2rem 1rem;margin-top:1.5rem}
+.phones{width:11rem;height:8rem;margin:auto;border:.8rem solid var(--ink);border-bottom:0;border-radius:6rem 6rem 0 0;position:relative}
+.phones::before,.phones::after{content:"";position:absolute;bottom:-1.5rem;left:-1.7rem;width:2.6rem;height:4rem;border-radius:1.2rem;background:var(--accent)}
+.phones::after{left:auto;right:-1.7rem}
+.phones+p{margin-top:2.5rem}
+#notes span{position:absolute;bottom:2rem;font-size:2rem;color:var(--accent);animation:rise 3s forwards;pointer-events:none}
+@keyframes rise{to{translate:0 -16rem;opacity:0;rotate:25deg}}
+
+/* Style journal */
+.journal{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,18rem),1fr));background:#fff;margin-top:1.5rem;box-shadow:0 14px 35px #42324e26;border-radius:.6rem}
+.journal>div{padding:1.5rem}
+.journal>div+div{border-left:2px dashed var(--lav);text-align:left}
+#outfit{width:100%;max-width:15rem;--dress:#b85c86;--scarf:#d9c7f2}
+.dress{fill:var(--dress);transition:fill .5s}.scarf{fill:var(--scarf);transition:fill .5s}
+
+/* Flip polaroids */
+.flip{display:grid;width:12rem;min-height:14rem;border-radius:.3rem;padding:.8rem;rotate:-3deg}
+.flip:nth-child(even){rotate:4deg;background:var(--green)}
+.flip span{grid-area:1/1;display:grid;place-content:center;transition:opacity .4s}
+.front{font:600 1.5rem Caveat,cursive}.front b{font-size:4rem}
+.back,.flip[aria-pressed=true] .front{opacity:0}
+.flip[aria-pressed=true] .back{opacity:1}
+
+/* Five different little things */
+.things{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:2rem;margin:2rem 0}
+.things button{font-size:3rem;width:6rem;height:6rem;padding:0}
+.bulb{background:#fff0a8!important}.bulb:hover{box-shadow:0 0 40px #e8b800}
+.brush{border-radius:60% 40% 55% 45%!important;background:var(--pink)!important}.brush:hover{rotate:-25deg}
+.ribbon{border-radius:.5rem!important;background:var(--lav)!important;rotate:45deg}.ribbon:hover{scale:1.15}
+.sprout{border-radius:0 0 3rem 3rem!important;background:var(--green)!important}.sprout:hover{height:7.5rem!important}
+.star{background:var(--ink)!important}.star:hover{rotate:360deg;transition:rotate .8s}
+
+/* Letter and footer */
+details{background:var(--pink);border-radius:1.5rem;padding:1.5rem;max-width:36rem;margin:1.5rem auto}
+summary{cursor:pointer;font:600 1.8rem Caveat,cursive}
+blockquote{background:var(--cream);margin-top:1rem;padding:1.5rem;font-family:Fraunces,Georgia,serif;text-align:left}
+footer{background:var(--green);padding:2.5rem 1rem}
+.js .reveal{opacity:0;translate:0 30px;transition:opacity .8s,translate .8s}
+.js .reveal.show{opacity:1;translate:0}
+@media(max-width:600px){.journal>div+div{border-left:0}nav{gap:.1rem .7rem;font-size:.95rem}html{scroll-padding-top:6rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}.js .reveal{opacity:1;translate:0}#notes{display:none}}
+
+/* Story, dreams, gallery and menu */
+.quote{font:italic 1.25rem/1.6 Fraunces,Georgia,serif;max-width:36rem;margin:1rem auto;color:var(--accent)}
+.story p{background:#fff;max-width:17rem;padding:1.5rem;box-shadow:0 8px 20px #42324e22;rotate:-2deg;border-bottom:5px dotted var(--pink)}
+.story p:nth-child(2){rotate:2deg;background:var(--lav)}
+.story p:nth-child(3){background:var(--green);border-radius:3rem .3rem}
+.path{list-style:none;max-width:26rem;margin:2rem auto}
+.path li{width:75%;background:#fff;border-radius:2rem;padding:.8rem;margin-bottom:1.8rem;position:relative}
+.path li:nth-child(even){margin-left:25%;background:var(--pink)}
+.path li:not(:last-child)::after{content:"┊";position:absolute;left:50%;top:100%;color:var(--accent)}
+.shot{border-radius:.3rem;padding:.6rem;rotate:-3deg}
+.shot:nth-child(even){rotate:3deg}
+.shot img{display:block;width:11rem;height:auto}
+.shot span{font:600 1.3rem Caveat,cursive}
+#viewer{margin:auto;border:0;border-radius:1rem;padding:1rem;text-align:center}
+#viewer img{display:block;width:min(75vw,28rem);margin-bottom:.8rem}
+#viewer::backdrop{background:#42324ecc}
+#top{position:fixed;right:1rem;bottom:1rem;width:2.8rem;line-height:2.8rem;border-radius:50%;background:var(--accent);color:#fff;text-decoration:none;z-index:6}
+#menu{display:none}
+@media(max-width:700px){.js #menu{display:inline-block}.js nav{display:none}.js nav.open{display:flex;flex-direction:column;padding-top:.6rem}html{scroll-padding-top:4.5rem}}
+
+/* Photos on the inspiration wall */
+.shot.photo img{width:11rem;height:14rem;object-fit:cover;object-position:50% 40%}
+#viewer img{max-height:70vh;object-fit:contain}
+
+/* Home page: words beside a photo arch with a turning mandala */
+#home{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,19rem),1fr));align-items:center;gap:2rem;padding-top:3rem}
+h1 em{display:block;color:var(--accent)}
+.art{width:min(100%,22rem);margin:auto}
+.window{display:block;width:100%;height:auto;filter:drop-shadow(0 14px 25px #42324e33);animation:bob 6s ease-in-out infinite}
+
+/* Diary cover */
+#cover{margin:auto;width:min(88vw,23rem);height:min(82vh,30rem);border:0;border-left:1.6rem solid var(--accent);border-radius:.5rem 2rem 2rem .5rem;background:var(--pink);color:var(--ink);text-align:center;box-shadow:0 25px 60px #42324e55;transform-origin:left;transition:transform .8s,opacity .8s}
+#cover[open]{display:flex;flex-direction:column;justify-content:center;align-items:center;gap:1.2rem}
+#cover::backdrop{background:var(--lav)}
+#cover.opening{transform:perspective(900px) rotateY(-100deg);opacity:0}
